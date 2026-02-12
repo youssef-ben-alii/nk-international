@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio | NK Architect International</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@200;400;600&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+</head>
+
+<body class="sub-page">
+
+<nav>
+    <div class="logo">
+        <img src="https://i.postimg.cc/PqdWyvnj/logonkblanc.png">
+        NK ARCHITECT INTERNATIONAL
+    </div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="index.html#contact">Contact us</a></li>
+    </ul>
+</nav>
+
+<section id="portfolio-main">
+    <div class="container">
+        <h2>Nos Projets</h2>
+
+        <!-- FILTRES -->
+        <div class="filter-wrapper">
+            <button class="filter-btn active" onclick="filterProjects('all')">Tous</button>
+            <button class="filter-btn" onclick="filterProjects('villa')">Villa</button>
+            <button class="filter-btn" onclick="filterProjects('immeuble')">Immeuble</button>
+            <button class="filter-btn" onclick="filterProjects('medical')">Médical</button>
+            <button class="filter-btn" onclick="filterProjects('competition')">Concours</button>
+            <button class="filter-btn" onclick="filterProjects('deco')">Décoration</button>
+        </div>
+
+        <!-- GRID -->
+        <div class="portfolio-grid-full">
+
+            <!-- VILLA -->
+            <div class="project-box villa">
+                <h4>Villa Contemporaine – Gammarth</h4>
+                <div class="img-wrapper" onclick="openModal('Villa Gammarth', 'Projet résidentiel contemporain haut de gamme.')">
+                    <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800">
+                    <div class="hover-overlay"><span>Détails</span></div>
+                </div>
+            </div>
+
+            <!-- MEDICAL -->
+            <div class="project-box medical">
+                <h4>Clinique du Parc – Tunis</h4>
+                <div class="img-wrapper" onclick="openModal('Clinique du Parc', 'Rénovation et extension d’une clinique privée.')">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800">
+                    <div class="hover-overlay"><span>Détails</span></div>
+                </div>
+            </div>
+            <!-- MEDICAL -->
+            <div class="project-box medical">
+                <h4>Extension Hôpital Cheiko - Djibouti </h4>
+                <div class="img-wrapper" onclick="openModal('Clinique du Parc', 'Rénovation et extension d’une clinique privée.')">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800">
+                    <div class="hover-overlay"><span>Détails</span></div>
+                </div>
+            </div>
+
+             <div class="project-box medical">
+                <h4> Hôpital Regional - Soudan</h4>
+                <div class="img-wrapper" onclick="openModal('Clinique du Parc', 'Rénovation et extension d’une clinique privée.')">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800">
+                    <div class="hover-overlay"><span>Détails</span></div>
+                </div>
+            </div>
+            <!-- VILLA -->
+            <div class="project-box villa">
+                <h4>Villa CH – Tunisie</h4>
+                <div class="img-wrapper" onclick="openModal('Villa Gammarth', 'Projet résidentiel contemporain haut de gamme.')">
+                    <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800">
+                    <div class="hover-overlay"><span>Détails</span></div>
+                </div>
+            </div>
+            <!--IMMEUBLE-->
+            <div class="project-box immeuble">
+                <h4>Immeuble Résidentiel – Tunis Centre</h4>
+                <div class="img-wrapper" onclick="openModal('Immeuble Tunis', 'Immeuble résidentiel moderne avec espaces communs luxueux.')">
+                    <img src="images/portfolio/immeuble-tunis.jpg" alt="Immeuble Tunis">
+                      <div class="hover-overlay"><span>Détails</span></div>
+                 </div>
+            </div>
+
+             <div class="project-box medical">
+                <h4> Hôpital Géneral - Soudan</h4>
+                <div class="img-wrapper" onclick="openModal('Clinique du Parc', 'Rénovation et extension d’une clinique privée.')">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800">
+                    <div class="hover-overlay"><span>Détails</span></div>
+                </div>
+            </div>
+
+                 <div class="project-box medical">
+                <h4> Hôpital Géneral - Soudan</h4>
+                <div class="img-wrapper" onclick="openModal('Clinique du Parc', 'Rénovation et extension d’une clinique privée.')">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800">
+                    <div class="hover-overlay"><span>Détails</span></div>
+                </div>
+            </div>
+
+                <div class="project-box medical">
+                <h4> Réhabilitation clinique Sainte-Anne - Côte d'Ivoire</h4>
+                <div class="img-wrapper" onclick="openModal('Clinique du Parc', 'Rénovation et extension d’une clinique privée.')">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800">
+                    <div class="hover-overlay"><span>Détails</span></div>
+                </div>
+            </div>
+            <!-- VILLA -->
+            <div class="project-box villa">
+                <h4>Villa de Charme – Tunisie</h4>
+                <div class="img-wrapper" onclick="openModal('Villa Gammarth', 'Projet résidentiel contemporain haut de gamme.')">
+                    <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800">
+                    <div class="hover-overlay"><span>Détails</span></div>
+                </div>
+            </div>
+
+                <div class="project-box medical">
+                <h4> Projet de construction Oil Clinic - Lybie</h4>
+                <div class="img-wrapper" onclick="openModal('Clinique du Parc', 'Rénovation et extension d’une clinique privée.')">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800">
+                    <div class="hover-overlay"><span>Détails</span></div>
+                </div>
+            </div>
+            <!-- VILLA -->
+            <div class="project-box villa">
+                <h4>Villa Mykonos – Tunisie</h4>
+                <div class="img-wrapper" onclick="openModal('Villa Gammarth', 'Projet résidentiel contemporain haut de gamme.')">
+                    <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800">
+                    <div class="hover-overlay"><span>Détails</span></div>
+                </div>
+            </div>
+
+                <div class="project-box medical">
+                <h4> Projet de construction Centre Medical Hannibal - Tunisie</h4>
+                <div class="img-wrapper" onclick="openModal('Clinique du Parc', 'Rénovation et extension d’une clinique privée.')">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800">
+                    <div class="hover-overlay"><span>Détails</span></div>
+                </div>
+            </div>
+                        <!-- VILLA -->
+            <div class="project-box villa">
+                <h4>Villa A – Gammarth</h4>
+                <div class="img-wrapper" onclick="openModal('Villa Gammarth', 'Projet résidentiel contemporain haut de gamme.')">
+                    <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800">
+                    <div class="hover-overlay"><span>Détails</span></div>
+                </div>
+            </div>
+
+
+               <div class="project-box medical">
+                <h4> Projet de construction Centre Medical Al Raja - Tunisie</h4>
+                <div class="img-wrapper" onclick="openModal('Clinique du Parc', 'Rénovation et extension d’une clinique privée.')">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800">
+                    <div class="hover-overlay"><span>Détails</span></div>
+                </div>
+            </div>
+
+            <!-- VILLA -->
+            <div class="project-box villa">
+                <h4>Villa G – Gammarth</h4>
+                <div class="img-wrapper" onclick="openModal('Villa Gammarth', 'Projet résidentiel contemporain haut de gamme.')">
+                    <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800">
+                    <div class="hover-overlay"><span>Détails</span></div>
+                </div>
+            </div>
+
+            <!-- COMPETITION -->
+            <div class="project-box competition">
+                <h4>Hôpital Régional Annexe – Cameroun</h4>
+                <div class="img-wrapper" onclick="openModal('Hôpital Régional', 'Projet de concours international.')">
+                    <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=800">
+                    <div class="hover-overlay"><span>Détails</span></div>
+                </div>
+            </div>
+
+                        <!-- VILLA -->
+            <div class="project-box villa">
+                <h4>Villa BM – Tunisie</h4>
+                <div class="img-wrapper" onclick="openModal('Villa Gammarth', 'Projet résidentiel contemporain haut de gamme.')">
+                    <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800">
+                    <div class="hover-overlay"><span>Détails</span></div>
+                </div>
+            </div>
+
+            <!-- COMPETITION -->
+            <div class="project-box competition">
+                <h4>Hôpital Général “Danilo I” – Monténégro</h4>
+                <div class="img-wrapper" onclick="openModal('Hôpital Danilo I', 'Concours international pour hôpital général.')">
+                    <img src="https://images.unsplash.com/photo-1576765607924-b90e2f37b52d?auto=format&fit=crop&w=800">
+                    <div class="hover-overlay"><span>Détails</span></div>
+                </div>
+            </div>
+            <!-- VILLA -->
+            <div class="project-box villa">
+                <h4>Villa M – Gammarth</h4>
+                <div class="img-wrapper" onclick="openModal('Villa Gammarth', 'Projet résidentiel contemporain haut de gamme.')">
+                    <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800">
+                    <div class="hover-overlay"><span>Détails</span></div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- MODAL -->
+<div id="projectModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDescription"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

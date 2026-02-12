@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NK ARCHITECT INTERNATIONAL | Architecture Durable</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@200;400;600&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <img src="https://i.postimg.cc/PqdWyvnj/logonkblanc.png" alt="NK Architect Logo">
+            NK ARCHITECT INTERNATIONAL
+        </div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="#contact">Contact us</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>NK ARCHITECT <br><span>INTERNATIONAL</span></h1>
+            <p>L'excellence architecturale au service du développement durable.</p>
+            <a href="portfolio.html" class="btn-pill">Nos réalisations</a>
+        </div>
+    </header>
+
+    <section id="about">
+        <div class="about-container">
+            <div class="about-text-block">
+                <h2>Notre Expérience</h2>
+                <p>Chez NK Architect International, nous croyons que l'architecture est bien plus que la simple construction de bâtiments : il s'agit de créer des environnements qui subliment l'expérience humaine.</p>
+                <a href="about.html" class="btn-pill">About Us</a>
+            </div>
+
+            <div class="about-stats-grid">
+                <div class="stat-card">
+                    <h3>20+</h3>
+                    <p>Années d'excellence en Architecture</p>
+                </div>
+                <div class="stat-card">
+                    <h3>400+</h3>
+                    <p>Projets livrés avec succès</p>
+                </div>
+                <div class="stat-card">
+                    <h3>99%</h3>
+                    <p>Taux de satisfaction client</p>
+                </div>
+                <div class="stat-card">
+                    <h3>08+</h3>
+                    <p>Pays d'intervention</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="services-wrapper">
+            <div class="service-header-left">
+                <div class="gold-line"></div>
+                <h2>Nos Services</h2>
+                <p>Une expertise complète pour chaque étape de votre projet.</p>
+            </div>
+            <div class="services-list-grid">
+                <div class="service-item" style="cursor: pointer;" onclick="window.location.href='services.html#programmation'">
+                    <span class="service-num">01</span>
+                    <div class="service-content">
+                        <h3>PROGRAMMATION - FAISABILITÉ</h3>
+                        <p>Analyse préliminaire et études de viabilité pour définir les bases solides de votre projet.</p>
+                    </div>
+                </div>
+                <div class="service-item" style="cursor: pointer;" onclick="window.location.href='services.html#conception'">
+                    <span class="service-num">02</span>
+                    <div class="service-content">
+                        <h3>CONCEPTION ARCHITECTURALE</h3>
+                        <p>Création de concepts uniques alliant esthétique moderne et fonctionnalité durable.</p>
+                    </div>
+                </div>
+                <div class="service-item" style="cursor: pointer;" onclick="window.location.href='services.html#ingenierie'">
+                    <span class="service-num">03</span>
+                    <div class="service-content">
+                        <h3>INGÉNIERIE</h3>
+                        <p>Expertise technique de pointe pour garantir la structure et la performance de vos édifices.</p>
+                    </div>
+                </div>
+                <div class="service-item" style="cursor: pointer;" onclick="window.location.href='services.html#surveillance'">
+                    <span class="service-num">04</span>
+                    <div class="service-content">
+                        <h3>SURVEILLANCE DES TRAVAUX</h3>
+                        <p>Contrôle rigoureux du chantier pour assurer une exécution fidèle aux plans et aux standards.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio">
+        <div class="section-header">
+            <h2>Portfolio</h2>
+        </div>
+        <div class="slider-wrapper">
+            <button class="arrow prev" onclick="moveSlide(-1)">&#10094;</button>
+            <div class="slider-container">
+                <div class="slider" id="mainSlider">
+                    <div class="project-card" onclick="openModal('Individual Residential House', 'Localisation : Canada.')">
+                        <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=800&q=80" alt="Projet Canada">
+                        <div class="overlay"><span>Détails</span></div>
+                        <div class="project-info"><h3>Residential House</h3><p>Canada</p></div>
+                    </div>
+                    <div class="project-card" onclick="openModal('Modern Interior', 'Design minimaliste.')">
+                        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" alt="Interior Design">
+                        <div class="overlay"><span>Détails</span></div>
+                        <div class="project-info"><h3>Interior Design</h3><p>Modern Loft</p></div>
+                    </div>
+                    <div class="project-card" onclick="openModal('Eco-Structure', 'Bâtiment durable.')">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80" alt="Eco Project">
+                        <div class="overlay"><span>Détails</span></div>
+                        <div class="project-info"><h3>Eco Structure</h3><p>Urban Site</p></div>
+                    </div>
+                </div>
+            </div>
+            <button class="arrow next" onclick="moveSlide(1)">&#10095;</button>
+        </div>
+        <div class="center-btn">
+            <a href="portfolio.html" class="btn-pill">Portfolio Complet</a>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-container">
+            <div class="footer-header">
+                <h2>Contact Us</h2>
+            </div>
+            <div class="contact-info-grid">
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Mobile</h4>
+                        <p>+216 99 822 300</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Adresse</h4>
+                        <p>Rue Hanoun, 1er étage, El menzah 7<br>2037 l’ariana, Tunis - Tunisie</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    </div>
+                    <div class="contact-details">
+                        <h4>E-mail</h4>
+                        <p>nketari.international@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NK ARCHITECT INTERNATIONAL. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h3 id="modalTitle"></h3>
+            <p id="modalDescription"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
